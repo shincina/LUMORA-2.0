@@ -1,1 +1,9 @@
-# Lumora 2.0\n\n```\nnpm install\nnpm run dev\nnpm run build   # output in dist/\n```\n\n- Text and contacts: src/data/eventData.js\n- Lead photos: put files in public/assets/ and add photo: "/assets/name.jpg" to each contact\n- Fonts: add Ethnocentric and Brittany Signature files to public/fonts/ and declare them in src/index.css\n
+# Lumora 2.0
+
+## Getting Started
+
+Install dependencies and start the development server:
+
+```bash
+npm install
+npm run dev
