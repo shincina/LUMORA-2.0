@@ -11,7 +11,6 @@ import About from './sections/About.jsx';
 import Tracks from './sections/Tracks.jsx';
 import Timeline from './sections/Timeline.jsx';
 import Prizes from './sections/Prizes.jsx';
-import Sponsors from './sections/Sponsors.jsx';
 import FAQ from './sections/FAQ.jsx';
 import Footer from './components/Footer.jsx';
 
@@ -32,7 +31,6 @@ export default function App() {
           <Tracks />
           <Timeline />
           <Prizes />
-          <Sponsors />
           <FAQ />
         </main>
 

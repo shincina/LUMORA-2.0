@@ -10,7 +10,6 @@ export const EVENT = {
   name: 'LUMORA', edition: '2.0', year: '2027', motto: 'Design the Unseen',
   organizer: 'MACE and GDG', venue: 'Indoor Stadium, MACE',
   dateLabel: '13–14 February 2027', format: 'UI/UX Hackathon', registrationsOpen: false,
-  startDate: '2027-02-13T09:00:00+05:30',
 };
 
 export const ABOUT = {
@@ -89,55 +88,47 @@ export const TRACKS = [
   },
 ];
 
+// [UPDATE] Lock final 2027 dates & hourly schedule
 export const TIMELINE = [
   {
-    step: '01',
-    date: '13 Jan 2027',
-    title: 'Website & Registration Live',
-    description: 'Official portal opens for solo & team applications on Devfolio.',
-    color: '#4285F4',
+    step: 'I',
+    date: 'TBA',
+    title: 'Apply on Devfolio',
+    description: 'Register solo or in a team of 1–3 via Devfolio.',
   },
   {
-    step: '02',
-    date: '30 Jan 2027',
-    title: 'Abstract Submission Deadline',
-    description: 'Final day to submit your idea abstract and lock your spot.',
-    color: '#EA4335',
+    step: 'II',
+    date: 'TBA',
+    title: 'Shortlist',
+    description: 'Approved teams get onboarding & rules.',
   },
   {
-    step: '03',
-    date: '05 Feb 2027',
-    title: 'Announcement of Shortlisted Teams',
-    description: 'Selected teams receive confirmation and onboarding details.',
-    color: '#FBBC04',
+    step: 'III',
+    date: 'Day 01 · AM',
+    title: 'Kickoff',
+    description: 'Tracks & problem statements go live.',
   },
   {
-    step: '04',
-    date: '13 Feb 2027',
-    title: 'Hackathon Begins',
-    description: 'Check-in, track reveal, kickoff & 18-hour design sprint at MACE.',
-    color: '#34A853',
-    highlight: true,
+    step: 'IV',
+    date: 'Day 01 · PM',
+    title: 'Mentor Review',
+    description: 'Quick feedback on flows & scope.',
   },
   {
-    step: '05',
-    date: '14 Feb 2027',
-    title: 'Hackathon Ends',
-    description: 'Final prototype submissions, live pitches & prize distribution.',
-    color: '#4285F4',
+    step: 'V',
+    date: 'Day 02',
+    title: 'Final Pitch',
+    description: 'Submit on Devfolio & demo to judges.',
   },
 ];
 
+// [UPDATE] Replace with confirmed 2027 prize pool
 export const PRIZES = {
-  total: '₹1,00,000',
-  main: [
-    { rank: '2nd', title: 'Second Prize', amount: '₹25,000', color: '#4285F4' },
-    { rank: '1st', title: 'First Prize', amount: '₹50,000', color: '#FBBC04', winner: true },
-    { rank: '3rd', title: 'Third Prize', amount: '₹15,000', color: '#EA4335' },
-  ],
-  special: [
-    { title: 'Best Innovative Design', amount: '₹5,000', color: '#34A853' },
-    { title: 'Best UX Design', amount: '₹5,000', color: '#4285F4' },
+  note: 'LUMORA 2026 featured cash awards (including a ₹5,000 Most Innovative Concept Award), certificates, and Devfolio swag. Final 2027 prizes will be announced soon.',
+  tiers: [
+    { rank: '01', title: 'Winner', reward: 'TBA', detail: 'Trophy, cash prize & finalist kit' },
+    { rank: '02', title: 'Runner-Up', reward: 'TBA', detail: 'Cash prize & certificates' },
+    { rank: '03', title: 'Most Innovative Concept', reward: 'TBA', detail: 'Special jury recognition' },
   ],
 };
 
@@ -183,6 +174,6 @@ export const FAQS = [
 
 // [UPDATE] Add real coordinator names and numbers before launch
 export const CONTACTS = [
-  { name: 'Malavika Saju', role: 'Contact', phone: '+91 97785 76946', photo: '/assets/malavika-saju.jpg' },
-  { name: 'Adithya Krishna', role: 'Contact', phone: '+91 96569 84266', photo: '/assets/adithya-krishna.jpg' },
+  { name: 'Malavika Saju', role: 'Contact', phone: '+91 97785 76946' },
+  { name: 'Adithya Krishna', role: 'Contact', phone: '+91 96569 84266' },
 ];

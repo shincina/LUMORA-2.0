@@ -6,7 +6,7 @@ import DevfolioButton from './DevfolioButton.jsx';
 
 const NAV_LINKS = [
   { label: 'About', href: '#about' },
-  { label: 'GDSC MACE', href: '#recap' },
+  { label: 'MACE', href: '#mace' },
   { label: 'Tracks', href: '#tracks' },
   { label: 'Timeline', href: '#timeline' },
   { label: 'Prizes', href: '#prizes' },
